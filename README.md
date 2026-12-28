@@ -1,7 +1,11 @@
 # UnifyUnits Laravel SDK
 
-A small Laravel HTTP client for the UnifyUnits Measurement API. It sends values
-as decimal strings so PHP floating-point conversion does not alter precision.
+A small Laravel HTTP client for the [UnifyUnits](https://unifyunits.com/)
+Measurement API. It sends values as decimal strings so PHP floating-point
+conversion does not alter precision.
+
+The [developer documentation](https://developers.unifyunits.com/) covers every
+endpoint and how to get an API key.
 
 ## Requirements
 
